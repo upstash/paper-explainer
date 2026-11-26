@@ -1,0 +1,38 @@
+{
+  "startedAt": "2026-11-26T13:52:45.961Z",
+  "pip": {
+    "seconds": 55.6,
+    "exitCode": 0
+  },
+  "withDocling": false,
+  "apt": {
+    "seconds": 114,
+    "exitCode": 0
+  },
+  "models": {
+    "seconds": 1.8,
+    "exitCode": 0
+  },
+  "dirs": {
+    "seconds": 0.2,
+    "exitCode": 0
+  },
+  "link": {
+    "seconds": 0.6,
+    "exitCode": 0
+  },
+  "smoke": {
+    "seconds": 9.6,
+    "exitCode": 0
+  },
+  "clean": {
+    "seconds": 1.5,
+    "exitCode": 0
+  },
+  "snapshot": {
+    "id": "ad2cac30-b664-4c46-9c1e-b126c51bfa98",
+    "seconds": 69.9,
+    "sizeGB": 0.66
+  },
+  "totalSeconds": 288.6
+}

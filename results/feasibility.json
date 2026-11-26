@@ -1,0 +1,237 @@
+{
+  "sys": {
+    "method": "sudo apt-get (passwordless sudo as boxuser)",
+    "ok": true,
+    "updateSeconds": 1.9,
+    "installSeconds": 115.5,
+    "versions": [
+      "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+      "dvisvgm 3.4.4",
+      "1.18.4",
+      "1.56.3",
+      "overlay          30G  1.2G   29G   4% /"
+    ]
+  },
+  "pip": {
+    "ok": true,
+    "pipSeconds": 55.8,
+    "modelDownloadSeconds": 1.7,
+    "versions": [
+      "kokoro-onnx       0.6.1",
+      "manim             0.22.1",
+      "manim-voiceover   0.4.0",
+      "numpy             2.5.5",
+      "onnxruntime       1.32.0",
+      "Manim Community v0.22.1"
+    ],
+    "pipTail": [
+      "Installing collected packages: text-unidecode, svgelements, pydub, glcontext, flatbuffers, watchdog, typing-extensions, tqdm, srt, soupsieve, skia-pathops, screeninfo, python-slugify, python-dotenv, pygments, pyglm, pyglet, pycparser, pycairo, protobuf, pillow, packaging, numpy, networkx, mutagen, moderngl, mdurl, manimpango, espeakng-loader, dlinfo, decorator, cloudpickle, click, av, audioop-lts, attrs, annotated-types, typing-inspection, sox, scipy, pydantic-core, onnxruntime, moderngl-window, markdown-it-py, mapbox-earcut, joblib, isosurfaces, cloup, cffi, beautifulsoup4, soundfile, rich, pydantic, phonemizer, manim, kokoro-onnx, manim-voiceover",
+      "",
+      "Successfully installed annotated-types-0.8.0 attrs-26.1.0 audioop-lts-0.2.2 av-19.0.2 beautifulsoup4-4.15.0 cffi-2.1.1 click-8.5.1 cloudpickle-3.1.3 cloup-4.0.0 decorator-5.3.2 dlinfo-2.0.0 espeakng-loader-0.2.4 flatbuffers-25.12.19 glcontext-3.1.0 isosurfaces-0.1.2 joblib-1.6.0 kokoro-onnx-0.6.1 manim-0.22.1 manim-voiceover-0.4.0 manimpango-0.7.1 mapbox-earcut-2.1.0 markdown-it-py-4.3.0 mdurl-0.1.2 moderngl-5.13.0 moderngl-window-3.1.1 mutagen-1.48.1 networkx-3.7 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 phonemizer-3.6.0 pillow-13.0.0 protobuf-7.36.2 pycairo-1.29.2 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydub-0.25.1 pyglet-2.1.19 pyglm-2.8.4 pygments-2.21.0 python-dotenv-1.2.4 python-slugify-8.0.4 rich-15.0.0 scipy-1.18.1 screeninfo-0.8.1 skia-pathops-0.9.2 soundfile-0.14.0 soupsieve-4.1.3 sox-1.5.0 srt-3.5.3 svgelements-1.9.6 text-unidecode-1.3 tqdm-4.70.1 typing-extensions-4.16.0 typing-inspection-0.4.5 watchdog-7.1.1",
+      "",
+      "[notice] A new release of pip is available: 26.2.2 -> 26.3",
+      "[notice] To update, run: pip install --upgrade pip"
+    ]
+  },
+  "render": {
+    "sceneSeconds": 5,
+    "runs": {
+      "480p15 (-ql)": {
+        "ok": true,
+        "seconds": 2.8
+      },
+      "1080p60 (-qh)": {
+        "ok": true,
+        "seconds": 8.6
+      },
+      "1080p30": {
+        "ok": true,
+        "seconds": 3.2
+      },
+      "720p30 (-qm)": {
+        "ok": true,
+        "seconds": 2.5
+      }
+    },
+    "files": [
+      "-rw-r--r-- 1 boxuser boxuser 45200 Nov 25 19:49 media/videos/feas_scene/480p15/stock_480p15.mp4",
+      "-rw-r--r-- 1 boxuser boxuser 218184 Nov 25 19:49 media/videos/feas_scene/1080p60/stock_1080p60.mp4",
+      "-rw-r--r-- 1 boxuser boxuser 150104 Nov 25 19:49 media/videos/feas_scene/1080p30/stock_1080p30.mp4",
+      "-rw-r--r-- 1 boxuser boxuser 94533 Nov 25 19:49 media/videos/feas_scene/720p30/stock_720p30.mp4"
+    ]
+  },
+  "tts": {
+    "ok": true,
+    "wallSeconds": 6.4,
+    "modelLoadSeconds": 0.76,
+    "synthSeconds": 3.15,
+    "audioSeconds": 19.05,
+    "realtimeFactor": 0.165,
+    "sampleRate": 24000,
+    "words": 53
+  },
+  "voiceover": {
+    "runs": {
+      "480p15": {
+        "ok": true,
+        "seconds": 6.9
+      },
+      "1080p30": {
+        "ok": true,
+        "seconds": 11.6
+      }
+    },
+    "durationAndAudioCodec": [
+      "14.500000",
+      "aac"
+    ]
+  },
+  "arxiv": {
+    "id": "1706.03762",
+    "ok": true,
+    "seconds": 0.3,
+    "out": [
+      "200 application/gzip 1150988",
+      "src: gzip compressed data, last modified: Thu Aug  3 00:07:25 2023, from Unix, original size modulo 2^32 2447360",
+      "Figures",
+      "background.tex",
+      "introduction.tex",
+      "model_architecture.tex",
+      "ms.tex",
+      "nips_2017.sty",
+      "parameter_attention.tex",
+      "results.tex",
+      "sqrt_d_trick.tex",
+      "src",
+      "training.tex",
+      "vis",
+      "visualizations.tex",
+      "why_self_attention.tex",
+      "ms.tex"
+    ]
+  },
+  "snapshot": {
+    "id": "0956269c-dfa1-4196-835c-c35cb42a7212",
+    "seconds": 100.5,
+    "size_bytes": 668670337,
+    "sizeGB": 0.67,
+    "status": "ready",
+    "diskUsage": [
+      "4.3G\t/",
+      "du: cannot read directory '/workspace': Permission denied",
+      "0\t/workspace"
+    ]
+  },
+  "fanout": {
+    "n": 6,
+    "okCount": 6,
+    "firstExecMin": 13.1,
+    "firstExecMax": 52.5,
+    "results": [
+      {
+        "i": 0,
+        "ok": true,
+        "createSeconds": 50.3,
+        "firstExecSeconds": 52.5,
+        "renderOk": true,
+        "renderSeconds": 2.2,
+        "out": "Manim Community v0.22.1"
+      },
+      {
+        "i": 1,
+        "ok": true,
+        "createSeconds": 11.3,
+        "firstExecSeconds": 13.1,
+        "out": "Manim Community v0.22.1"
+      },
+      {
+        "i": 2,
+        "ok": true,
+        "createSeconds": 11.4,
+        "firstExecSeconds": 13.1,
+        "out": "Manim Community v0.22.1"
+      },
+      {
+        "i": 3,
+        "ok": true,
+        "createSeconds": 11.3,
+        "firstExecSeconds": 13.1,
+        "out": "Manim Community v0.22.1"
+      },
+      {
+        "i": 4,
+        "ok": true,
+        "createSeconds": 11.2,
+        "firstExecSeconds": 13.3,
+        "out": "Manim Community v0.22.1"
+      },
+      {
+        "i": 5,
+        "ok": true,
+        "createSeconds": 11.3,
+        "firstExecSeconds": 13.1,
+        "out": "Manim Community v0.22.1"
+      }
+    ]
+  },
+  "cleanup": {
+    "deletedBox": "destined-macaw-59918",
+    "keptSnapshot": "0956269c-dfa1-4196-835c-c35cb42a7212"
+  },
+  "agent": {
+    "model": "openrouter/anthropic/claude-sonnet-5.5",
+    "bootSeconds": 15.6,
+    "agentSeconds": 57.8,
+    "toolCalls": 13,
+    "usage": {
+      "inputTokens": 14,
+      "outputTokens": 4775,
+      "cachedInputTokens": 161472
+    },
+    "cost": {
+      "inputTokens": 14,
+      "outputTokens": 4775,
+      "cachedInputTokens": 161472,
+      "computeMs": 57826,
+      "totalUsd": 0.1364872
+    },
+    "finalBytes": 751990,
+    "files": [
+      ".:",
+      "total 740",
+      "drwxr-xr-x 5 boxuser boxuser    109 Nov 25 19:58 .",
+      "drwxr-xr-x 5 boxuser boxuser    189 Nov 25 19:57 ..",
+      "drwxr-xr-x 2 boxuser boxuser     43 Nov 25 19:58 __pycache__",
+      "-rw-r--r-- 1 boxuser boxuser 751990 Nov 25 19:58 final.mp4",
+      "drwxr-xr-x 2 boxuser boxuser     82 Nov 25 19:57 frames",
+      "drwxr-xr-x 6 boxuser boxuser     82 Nov 25 19:57 media",
+      "-rw-r--r-- 1 boxuser boxuser   2733 Nov 25 19:58 scene.py",
+      "",
+      "frames:",
+      "total 212",
+      "drwxr-xr-x 2 boxuser boxuser    82 Nov 25 19:57 .",
+      "drwxr-xr-x 5 boxuser boxuser   109 Nov 25 19:58 ..",
+      "-rw-r--r-- 1 boxuser boxuser 38584 Nov 25 19:58 f1.png",
+      "-rw-r--r-- 1 boxuser boxuser 68481 Nov 25 19:58 f2.png",
+      "-rw-r--r-- 1 boxuser boxuser 67821 Nov 25 19:58 f3.png",
+      "-rw-r--r-- 1 boxuser boxuser 34330 Nov 25 19:58 f4.png",
+      "13.466667"
+    ],
+    "tools": [
+      "3s Read {\"file_path\":\"/workspace/home/feas/TASK.md\"}",
+      "4.1s Bash {\"command\":\"mkdir -p /workspace/home/feas/agent/frames; ls /workspace/home/lib; sed -n 1,60p /workspace/home/l",
+      "17.8s Bash {\"command\":\"cd /workspace/home/feas/agent && cat > scene.py <<'EOF'\\nfrom manim import *\\nfrom manim_voiceover",
+      "27.7s Bash {\"command\":\"D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 media/videos/scene/480p15/draft.mp4",
+      "28s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f1.png\"}",
+      "28.2s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f2.png\"}",
+      "28.9s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f3.png\"}",
+      "29.7s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f4.png\"}",
+      "42s Bash {\"command\":\"python3 - <<'EOF'\\ns=open('scene.py').read()\\na=s.index(\\\"        specs = \\\")\\nb=s.index(\\\"       ",
+      "43s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f3.png\"}",
+      "43.1s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f2.png\"}",
+      "48.8s Read {\"file_path\":\"/workspace/home/feas/agent/frames/f4.png\"}",
+      "49.8s Bash {\"command\":\"PYTHONPATH=/workspace/home/lib manim -qh --fps 30 --disable_caching -o final scene.py Scene1 2>&1 "
+    ]
+  }
+}

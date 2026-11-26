@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Measurements are kept; media, logs and screenshots from local runs are not.
+results/*
+!results/feasibility.json
+!results/base-build.json
+
+# Written by `next dev` for coding agents; not part of the project.
+AGENTS.md
+__pycache__
